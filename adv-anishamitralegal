@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adv. Anisha Mitra | Legal Consultancy</title>
+  <meta name="description" content="Professional legal consultancy services by Adv. Anisha Mitra. Get expert advice in civil, criminal, corporate, and family law." />
+  <style>
+    :root {
+      --primary: #0b3c5d;
+      --secondary: #c9a24d;
+      --light: #f8fafc;
+      --dark: #1f2933;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #f1f5f9, #ffffff);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    
+    /* BACKGROUND THEME UPDATE */
+    header {
+      /* This adds a professional legal-themed background image */
+      background: linear-gradient(rgba(11, 60, 93, 0.85), rgba(6, 38, 61, 0.85)), 
+                  url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1350&q=80');
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 42px;
+      letter-spacing: 1px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    header p {
+      margin: 0;
+      font-size: 20px;
+      opacity: 0.95;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+    .section {
+      background: #fff;
+      margin-bottom: 35px;
+      padding: 35px;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+    .section h2 {
+      margin-top: 0;
+      color: var(--primary);
+      font-size: 28px;
+      position: relative;
+    }
+    .section h2::after {
+      content: "";
+      width: 60px;
+      height: 4px;
+      background: var(--secondary);
+      display: block;
+      margin-top: 8px;
+      border-radius: 2px;
+    }
+    
+    /* PROFILE PIC STYLING */
+    .profile-container {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .profile-pic {
+      width: 180px; 
+      height: 180px; 
+      object-fit: cover; 
+      border-radius: 50%; 
+      border: 5px solid var(--secondary); 
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-top: 25px;
+    }
+    .service-box {
+      background: var(--light);
+      padding: 25px 20px;
+      border-radius: 12px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .service-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+    }
+    .service-box h3 {
+      margin-top: 0;
+      color: var(--primary);
+      font-size: 20px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    ul li {
+      margin-bottom: 10px;
+    }
+    .cta {
+      text-align: center;
+      background: linear-gradient(135deg, #f8fafc, #eef2f7);
+    }
+    .btn {
+      display: inline-block;
+      padding: 15px 34px;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 16px;
+      font-weight: 600;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+    .btn:hover {
+      background: #06263d;
+      transform: translateY(-2px);
+    }
+    footer {
+      background: #0b3c5d;
+      color: #fff;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 14px;
+    }
+    .whatsapp-float {
+      position: fixed;
+      width: 62px;
+      height: 62px;
+      bottom: 28px;
+      right: 28px;
+      background-color: #25d366;
+      color: #fff;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+      z-index: 1000;
+    }
+    @media (max-width: 600px) {
+      .profile-container {
+        justify-content: center;
+        text-align: center;
+      }
+      header h1 { font-size: 34px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Adv. Anisha Mitra</h1>
+  <p>Trusted Legal Consultancy & Advisory Services</p>
+</header>
+
+<div class="container">
+
+  <div class="section profile">
+    <h2>About the Advocate</h2>
+    <div class="profile-container">
+      <img src="profile.jpg" alt="Advocate Anisha Mitra" class="profile-pic">
+      
+      <div>
+        <p>
+          <strong>Adv. Anisha Mitra</strong> provides professional, transparent, and result-oriented legal services.
+          With a client-first approach, she aims to simplify complex legal matters and deliver timely solutions.
+        </p>
+        <p>
+          Known for ethical practice, clear communication, and strong legal representation across multiple domains of law.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-box"><h3>Civil Law</h3><p>Property disputes, agreements, and recovery.</p></div>
+      <div class="service-box"><h3>Criminal Law</h3><p>Defense, bail matters, and FIR guidance.</p></div>
+      <div class="service-box"><h3>Family Law</h3><p>Divorce, custody, and matrimonial disputes.</p></div>
+      <div class="service-box"><h3>Corporate Law</h3><p>Contracts, notices, and compliance.</p></div>
+    </div>
+  </div>
+
+  <div class="section cta">
+    <h2>Consult Now</h2>
+    <p>Get expert legal advice via WhatsApp or Email.</p>
+    <a class="btn" href="https://wa.me/+917001477464" target="_blank">Consult on WhatsApp</a>
+    <br/><br/>
+    <a class="btn" href="mailto:mitraanisha438@gmail.com">Email Us</a>
+    <p style="margin-top:20px; font-size:18px; font-weight:600; color:var(--primary);">
+      Consultancy Fees: <span style="color:var(--secondary);">₹1,500</span>
+    </p>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Adv. Anisha Mitra Legal Consultancy. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
